@@ -2386,6 +2386,10 @@ const HomePage = () => {
                 </button>
               </div>
             </div>
+
+            <div className="shrink-0 border-t border-slate-200 px-4 sm:px-5 py-3">
+              <p className="text-xs text-slate-400 text-center">by sinchan</p>
+            </div>
           </div>
         </div>
       )}
